@@ -1,0 +1,4 @@
+# My first project as a UJ IT Student
+print("Hello World!")
+print("University of Johannesburg IT Department - 2026")
+print("My GitHub journey has officially started.")
